@@ -9,8 +9,15 @@
 /* Begin PBXBuildFile section */
 		13CD079DC430CB8D91933369 /* Stamp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8AF26533CAFC239724E7C9B /* Stamp.swift */; };
 		2546D2B6C2FC74920398019C /* Renderer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 70754A8A22C0435F3C59BAF4 /* Renderer.swift */; };
+		2BF4A6F7B24785EFF25B7971 /* Recorder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 83BF8F4ED9EFD984B7383D65 /* Recorder.swift */; };
+		2D32BDA3254BFFF1B2912C93 /* GrainClubControls.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 0C289C5637D759C0B86E1CF2 /* GrainClubControls.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		517DCE7DA3FE84C1855FE168 /* GrainClubControls.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5BB3940B7D02111D692982E8 /* GrainClubControls.swift */; };
+		6A3FDA5EBB588E5EDA023FF8 /* OpenIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20890A15D318F3C9215C1A20 /* OpenIntent.swift */; };
 		7566DB5DE90B257F027D7DBD /* Film.metal in Sources */ = {isa = PBXBuildFile; fileRef = 8162964229FC55E4B165531A /* Film.metal */; };
 		A2E0334A24116BD1ED01F6AA /* CameraScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = F54424D1630D30BC26E5F1B7 /* CameraScreen.swift */; };
+		B002729DD44EF8E6A273BC2D /* OpenIntent.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20890A15D318F3C9215C1A20 /* OpenIntent.swift */; };
+		B8F4E7EE07903F9C7C120C0E /* Frames.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4FA588B281B54260207B881 /* Frames.swift */; };
+		B9EAC9764397F3048400936B /* Roll.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5883959E3B3E16FF369086F3 /* Roll.swift */; };
 		CC4F7AF082DABC52299EC43D /* looks.json in Resources */ = {isa = PBXBuildFile; fileRef = AE41ED449A4852D1A8604512 /* looks.json */; };
 		DA29A3ED03CDEF13F371BABD /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = CE241B1F0E4866C4F8BDE5D4 /* Assets.xcassets */; };
 		DCA3BFDF00460624F5F4AF4D /* Looks.swift in Sources */ = {isa = PBXBuildFile; fileRef = 33FCAE7291C30F48C1E817AD /* Looks.swift */; };
@@ -18,14 +25,45 @@
 		F9851E45D3128F004443B8C6 /* Camera.swift in Sources */ = {isa = PBXBuildFile; fileRef = F1599008305F9B72E6C0B159 /* Camera.swift */; };
 /* End PBXBuildFile section */
 
+/* Begin PBXContainerItemProxy section */
+		883A8380C2207C5EE9E908F9 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 7AB3977716E07F573EEF5D4B /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = F01888F0D98576544B2221BB;
+			remoteInfo = GrainClubControls;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		884CBB1FBCC951D5331B7975 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				2D32BDA3254BFFF1B2912C93 /* GrainClubControls.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		0C289C5637D759C0B86E1CF2 /* GrainClubControls.appex */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = "wrapper.app-extension"; path = GrainClubControls.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		20890A15D318F3C9215C1A20 /* OpenIntent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OpenIntent.swift; sourceTree = "<group>"; };
 		33FCAE7291C30F48C1E817AD /* Looks.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Looks.swift; sourceTree = "<group>"; };
+		5883959E3B3E16FF369086F3 /* Roll.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Roll.swift; sourceTree = "<group>"; };
+		5BB3940B7D02111D692982E8 /* GrainClubControls.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GrainClubControls.swift; sourceTree = "<group>"; };
 		5BF90EBFCD598FAC360AA634 /* Model.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Model.swift; sourceTree = "<group>"; };
 		5FB463E410A2A6EDFEA3A18A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		70754A8A22C0435F3C59BAF4 /* Renderer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Renderer.swift; sourceTree = "<group>"; };
 		8162964229FC55E4B165531A /* Film.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Film.metal; sourceTree = "<group>"; };
+		83BF8F4ED9EFD984B7383D65 /* Recorder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Recorder.swift; sourceTree = "<group>"; };
+		909C22633AED77A0F9AEF622 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 		A8AF26533CAFC239724E7C9B /* Stamp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Stamp.swift; sourceTree = "<group>"; };
 		AE41ED449A4852D1A8604512 /* looks.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = looks.json; sourceTree = "<group>"; };
+		C4FA588B281B54260207B881 /* Frames.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Frames.swift; sourceTree = "<group>"; };
 		CE241B1F0E4866C4F8BDE5D4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		F1599008305F9B72E6C0B159 /* Camera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Camera.swift; sourceTree = "<group>"; };
 		F54424D1630D30BC26E5F1B7 /* CameraScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CameraScreen.swift; sourceTree = "<group>"; };
@@ -40,20 +78,34 @@
 				F1599008305F9B72E6C0B159 /* Camera.swift */,
 				F54424D1630D30BC26E5F1B7 /* CameraScreen.swift */,
 				8162964229FC55E4B165531A /* Film.metal */,
+				C4FA588B281B54260207B881 /* Frames.swift */,
 				5FB463E410A2A6EDFEA3A18A /* Info.plist */,
 				AE41ED449A4852D1A8604512 /* looks.json */,
 				33FCAE7291C30F48C1E817AD /* Looks.swift */,
 				5BF90EBFCD598FAC360AA634 /* Model.swift */,
+				83BF8F4ED9EFD984B7383D65 /* Recorder.swift */,
 				70754A8A22C0435F3C59BAF4 /* Renderer.swift */,
+				5883959E3B3E16FF369086F3 /* Roll.swift */,
 				A8AF26533CAFC239724E7C9B /* Stamp.swift */,
 			);
 			path = GrainClub;
 			sourceTree = "<group>";
 		};
+		5465957245162E059E986B88 /* Controls */ = {
+			isa = PBXGroup;
+			children = (
+				5BB3940B7D02111D692982E8 /* GrainClubControls.swift */,
+				909C22633AED77A0F9AEF622 /* Info.plist */,
+			);
+			path = Controls;
+			sourceTree = "<group>";
+		};
 		6D3525C97BD2A5A240C464F4 = {
 			isa = PBXGroup;
 			children = (
+				5465957245162E059E986B88 /* Controls */,
 				4FB8F00B1BE8A48BC722FC47 /* GrainClub */,
+				EF8CC176A7FBA2C3786118D2 /* Shared */,
 				708ED50B7A85DC1182AD7851 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -62,8 +114,17 @@
 			isa = PBXGroup;
 			children = (
 				FEAD88B4EA60D0523FA7FBDF /* GrainClub.app */,
+				0C289C5637D759C0B86E1CF2 /* GrainClubControls.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		EF8CC176A7FBA2C3786118D2 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				20890A15D318F3C9215C1A20 /* OpenIntent.swift */,
+			);
+			path = Shared;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -75,10 +136,12 @@
 			buildPhases = (
 				571BC810216F2363F996AB26 /* Sources */,
 				88ED91266BB24C8A66B3312A /* Resources */,
+				884CBB1FBCC951D5331B7975 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				223AD6156E546B3F17E6375F /* PBXTargetDependency */,
 			);
 			name = GrainClub;
 			packageProductDependencies = (
@@ -86,6 +149,23 @@
 			productName = GrainClub;
 			productReference = FEAD88B4EA60D0523FA7FBDF /* GrainClub.app */;
 			productType = "com.apple.product-type.application";
+		};
+		F01888F0D98576544B2221BB /* GrainClubControls */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E7329EB2FE4708833D351D21 /* Build configuration list for PBXNativeTarget "GrainClubControls" */;
+			buildPhases = (
+				4662D5809693DAD9ED38C67F /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GrainClubControls;
+			packageProductDependencies = (
+			);
+			productName = GrainClubControls;
+			productReference = 0C289C5637D759C0B86E1CF2 /* GrainClubControls.appex */;
+			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
 
@@ -97,6 +177,11 @@
 				LastUpgradeCheck = 1600;
 				TargetAttributes = {
 					2C22A25EB2F646A3ED274332 = {
+						DevelopmentTeam = X4U29R3JZX;
+						ProvisioningStyle = Automatic;
+					};
+					F01888F0D98576544B2221BB = {
+						DevelopmentTeam = X4U29R3JZX;
 						ProvisioningStyle = Automatic;
 					};
 				};
@@ -116,6 +201,7 @@
 			projectRoot = "";
 			targets = (
 				2C22A25EB2F646A3ED274332 /* GrainClub */,
+				F01888F0D98576544B2221BB /* GrainClubControls */,
 			);
 		};
 /* End PBXProject section */
@@ -133,6 +219,15 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		4662D5809693DAD9ED38C67F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				517DCE7DA3FE84C1855FE168 /* GrainClubControls.swift in Sources */,
+				6A3FDA5EBB588E5EDA023FF8 /* OpenIntent.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		571BC810216F2363F996AB26 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -140,14 +235,26 @@
 				F9851E45D3128F004443B8C6 /* Camera.swift in Sources */,
 				A2E0334A24116BD1ED01F6AA /* CameraScreen.swift in Sources */,
 				7566DB5DE90B257F027D7DBD /* Film.metal in Sources */,
+				B8F4E7EE07903F9C7C120C0E /* Frames.swift in Sources */,
 				DCA3BFDF00460624F5F4AF4D /* Looks.swift in Sources */,
 				DEA6B980D2AD1999705F3D11 /* Model.swift in Sources */,
+				B002729DD44EF8E6A273BC2D /* OpenIntent.swift in Sources */,
+				2BF4A6F7B24785EFF25B7971 /* Recorder.swift in Sources */,
 				2546D2B6C2FC74920398019C /* Renderer.swift in Sources */,
+				B9EAC9764397F3048400936B /* Roll.swift in Sources */,
 				13CD079DC430CB8D91933369 /* Stamp.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		223AD6156E546B3F17E6375F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = F01888F0D98576544B2221BB /* GrainClubControls */;
+			targetProxy = 883A8380C2207C5EE9E908F9 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
 		6B34C7C1E4B41FDD882F7B06 /* Debug */ = {
@@ -163,6 +270,24 @@
 				);
 				PRODUCT_BUNDLE_IDENTIFIER = com.yashdeep.grainclub;
 				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		73F68FDEA94F82CFD3A7953D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Controls/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yashdeep.grainclub.controls;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
 				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Debug;
@@ -203,8 +328,9 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = X4U29R3JZX;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				ENABLE_TESTABILITY = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -222,7 +348,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 0.1;
+				MARKETING_VERSION = 0.2;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -234,6 +360,24 @@
 				TARGETED_DEVICE_FAMILY = 1;
 			};
 			name = Debug;
+		};
+		7B47805FA6F9AE3688EA1843 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Controls/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.yashdeep.grainclub.controls;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
 		};
 		8BA4F29B63A6F3FBDE20942F /* Release */ = {
 			isa = XCBuildConfiguration;
@@ -288,8 +432,9 @@
 				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COPY_PHASE_STRIP = NO;
-				CURRENT_PROJECT_VERSION = 1;
+				CURRENT_PROJECT_VERSION = 2;
 				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = X4U29R3JZX;
 				ENABLE_NS_ASSERTIONS = NO;
 				ENABLE_STRICT_OBJC_MSGSEND = YES;
 				GCC_C_LANGUAGE_STANDARD = gnu11;
@@ -301,7 +446,7 @@
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
-				MARKETING_VERSION = 0.1;
+				MARKETING_VERSION = 0.2;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -330,6 +475,15 @@
 			buildConfigurations = (
 				6B34C7C1E4B41FDD882F7B06 /* Debug */,
 				8BA4F29B63A6F3FBDE20942F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E7329EB2FE4708833D351D21 /* Build configuration list for PBXNativeTarget "GrainClubControls" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73F68FDEA94F82CFD3A7953D /* Debug */,
+				7B47805FA6F9AE3688EA1843 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;

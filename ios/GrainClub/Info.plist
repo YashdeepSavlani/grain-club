@@ -24,8 +24,10 @@
 	<true/>
 	<key>NSCameraUsageDescription</key>
 	<string>Grain Club uses the camera to take photos through its film looks.</string>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Grain Club records sound with the videos you take.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
-	<string>Grain Club saves the photos you take to your Photos library.</string>
+	<string>Grain Club saves the photos and videos you take to your Photos library.</string>
 	<key>UILaunchScreen</key>
 	<dict/>
 	<key>UIRequiresFullScreen</key>
