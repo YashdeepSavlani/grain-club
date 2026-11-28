@@ -65,6 +65,17 @@ final class FilmRenderer {
         return (tex, cvTex)
     }
 
+    /// Wraps a video frame being written as a texture the film engine can draw into.
+    func target(from buffer: CVPixelBuffer) -> (MTLTexture, CVMetalTexture)? {
+        guard let cache = cache else { return nil }
+        let w = CVPixelBufferGetWidth(buffer), h = CVPixelBufferGetHeight(buffer)
+        let attrs = [kCVMetalTextureUsage as String: NSNumber(value: MTLTextureUsage([.renderTarget, .shaderRead]).rawValue)] as CFDictionary
+        var cv: CVMetalTexture?
+        let r = CVMetalTextureCacheCreateTextureFromImage(nil, cache, buffer, attrs, .bgra8Unorm, w, h, 0, &cv)
+        guard r == kCVReturnSuccess, let cvTex = cv, let tex = CVMetalTextureGetTexture(cvTex) else { return nil }
+        return (tex, cvTex)
+    }
+
     /// The centred part of the source that fills a picture of the given width/height ratio.
     static func crop(srcW: Double, srcH: Double, aspect: Double) -> SIMD4<Float> {
         let sa = srcW / max(srcH, 1)

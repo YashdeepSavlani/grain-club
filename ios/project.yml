@@ -7,16 +7,19 @@ options:
 settings:
   base:
     SWIFT_VERSION: "5.0"
-    MARKETING_VERSION: "0.1"
-    CURRENT_PROJECT_VERSION: "1"
+    MARKETING_VERSION: "0.2"
+    CURRENT_PROJECT_VERSION: "2"
     TARGETED_DEVICE_FAMILY: "1"
     CODE_SIGN_STYLE: Automatic
+    DEVELOPMENT_TEAM: X4U29R3JZX
     ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
 targets:
   GrainClub:
     type: application
     platform: iOS
-    sources: [GrainClub]
+    sources: [GrainClub, Shared]
+    dependencies:
+      - target: GrainClubControls
     scheme: {}
     settings:
       base:
@@ -35,4 +38,23 @@ targets:
         UIViewControllerBasedStatusBarAppearance: false
         UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
         NSCameraUsageDescription: Grain Club uses the camera to take photos through its film looks.
-        NSPhotoLibraryAddUsageDescription: Grain Club saves the photos you take to your Photos library.
+        NSPhotoLibraryAddUsageDescription: Grain Club saves the photos and videos you take to your Photos library.
+        NSMicrophoneUsageDescription: Grain Club records sound with the videos you take.
+  GrainClubControls:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "18.0"
+    sources: [Controls, Shared]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.yashdeep.grainclub.controls
+        GENERATE_INFOPLIST_FILE: "NO"
+        SKIP_INSTALL: "YES"
+    info:
+      path: Controls/Info.plist
+      properties:
+        CFBundleDisplayName: Grain Club
+        CFBundleShortVersionString: "$(MARKETING_VERSION)"
+        CFBundleVersion: "$(CURRENT_PROJECT_VERSION)"
+        NSExtension:
+          NSExtensionPointIdentifier: com.apple.widgetkit-extension

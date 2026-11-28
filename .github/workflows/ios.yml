@@ -22,7 +22,7 @@ jobs:
       - name: Keep the generated Xcode project in the repo
         if: github.ref_name == 'ios'
         run: |
-          git add -f ios/GrainClub.xcodeproj ios/GrainClub/Info.plist
+          git add -f ios/GrainClub.xcodeproj ios/GrainClub/Info.plist ios/Controls/Info.plist
           if ! git diff --cached --quiet; then
             git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Update the generated Xcode project"
             git push -q origin HEAD:ios
@@ -45,8 +45,8 @@ jobs:
           mkdir -p Payload
           cp -R build/Build/Products/Release-iphoneos/GrainClub.app Payload/
           # an ad-hoc signature, so sideloading tools have a valid signature to replace
-          codesign --force --sign - --timestamp=none Payload/GrainClub.app
-          codesign --verify --verbose Payload/GrainClub.app
+          codesign --force --deep --sign - --timestamp=none Payload/GrainClub.app
+          codesign --verify --deep --verbose Payload/GrainClub.app
           zip -qry GrainClub.ipa Payload
           ls -la GrainClub.ipa
       - name: Publish the app file
