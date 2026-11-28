@@ -1,7 +1,7 @@
 # Xcode project description. The cloud build turns this into GrainClub.xcodeproj with XcodeGen.
 name: GrainClub
 options:
-  bundleIdPrefix: club.grain
+  bundleIdPrefix: com.yashdeep
   deploymentTarget:
     iOS: "16.0"
 settings:
@@ -10,9 +10,7 @@ settings:
     MARKETING_VERSION: "0.1"
     CURRENT_PROJECT_VERSION: "1"
     TARGETED_DEVICE_FAMILY: "1"
-    CODE_SIGNING_ALLOWED: "NO"
-    CODE_SIGNING_REQUIRED: "NO"
-    CODE_SIGN_IDENTITY: ""
+    CODE_SIGN_STYLE: Automatic
     ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
 targets:
   GrainClub:
@@ -22,7 +20,7 @@ targets:
     scheme: {}
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: club.grain.camera
+        PRODUCT_BUNDLE_IDENTIFIER: com.yashdeep.grainclub
         GENERATE_INFOPLIST_FILE: "NO"
     info:
       path: GrainClub/Info.plist

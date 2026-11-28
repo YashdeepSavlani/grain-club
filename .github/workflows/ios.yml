@@ -19,6 +19,14 @@ jobs:
         run: |
           brew install xcodegen
           cd ios && xcodegen generate
+      - name: Keep the generated Xcode project in the repo
+        if: github.ref_name == 'ios'
+        run: |
+          git add -f ios/GrainClub.xcodeproj ios/GrainClub/Info.plist
+          if ! git diff --cached --quiet; then
+            git -c user.name=ci -c user.email=ci@users.noreply.github.com commit -qm "Update the generated Xcode project"
+            git push -q origin HEAD:ios
+          fi
       - name: Build
         run: |
           cd ios
